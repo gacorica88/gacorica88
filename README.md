@@ -73,7 +73,17 @@ I'm a hands-on engineer who's just as comfortable on the people side. I like tak
       <code>CAD</code> <code>Reverse engineering</code> <code>Tolerance design</code> <code>Multicolor 3D printing</code>
     </td>
   </tr>
-  <!-- PORTABLE ROUTER (in progress): add a row here once the repo is linked. -->
+  <tr>
+    <td width="320" valign="top">
+      <a href="https://github.com/gacorica88/Small-Portable-VPN"><img src="https://github.com/user-attachments/assets/97ce7050-66ff-4d3f-95e3-8fe254b19786" width="220" alt="Netgear R6080 taken apart"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/gacorica88/Small-Portable-VPN">Small Portable VPN</a> <img src="https://img.shields.io/badge/status-in%20progress-orange" alt="In progress" valign="middle"></h3>
+      I'm repurposing a $5 secondhand Netgear R6080 as a pocket-sized VPN router running OpenWrt. It will protect me on public Wi-Fi at airports, cafes and school, and it's my hands-on start in networking before I build a homelab.
+      <br><br>
+      <code>OpenWrt</code> <code>Networking</code> <code>VPN</code> <code>Router hardware</code>
+    </td>
+  </tr>
 </table>
 
 ## Skills
@@ -83,6 +93,7 @@ I'm a hands-on engineer who's just as comfortable on the people side. I like tak
 | **Hardware** | PCB design (EasyEDA Pro) · analog front ends · LTspice simulation · Li-ion charging and power design · board bring-up |
 | **Embedded** | ESP32, ESP32-S3, ESP32-C3, ESP32-CAM · STM32 · Bluetooth LE, Wi-Fi and ESP-NOW · I²C · UART · servo control |
 | **AI and software** | Python · edge/host AI pipelines · NVIDIA Jetson · on-device face detection · desktop apps |
+| **Networking** | OpenWrt · VPNs · router hardware (learning) |
 | **Mechanical** | CAD (Fusion 360) · design for 3D printing · tolerance design · multicolor FDM |
 | **Quality and leadership** | Quality Manager intern at Amazon |
 

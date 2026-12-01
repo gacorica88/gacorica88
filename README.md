@@ -22,7 +22,7 @@
 I'm a hands-on engineer who's just as comfortable on the people side. I like taking an idea from a breadboard to a finished board: my wearable AI device went through four hardware revisions, and I built every part of it myself. Last summer I was a Quality Manager intern at Amazon.
 
 - **Studying:** Biomedical Engineering at Stevens Institute of Technology, graduating May 2027
-- **Currently:** bringing up LEWNIS v1, my senior design team's sweat-lactate potentiostat. The first boards arrive December 4.
+- **Currently:** bringing up LEWNIS v1, the sweat-lactate potentiostat I designed for my senior design project. The first boards arrive December 4.
 - **Open to:** hands-on engineering roles across hardware, embedded systems, medical devices and quality, starting after graduation
 - **Reach me:** [LinkedIn](https://www.linkedin.com/in/giorgiocorica/)
 
@@ -42,6 +42,17 @@ I'm a hands-on engineer who's just as comfortable on the people side. I like tak
   </tr>
   <tr>
     <td width="320" valign="top">
+      <a href="https://github.com/gacorica88/LEWNIS-v1-Wearable-Sweat-Lactate-Potentiostat"><img src="https://github.com/gacorica88/LEWNIS-v1-Wearable-Sweat-Lactate-Potentiostat/raw/main/images/board-3d.png" width="300" alt="3D render of the LEWNIS v1 board"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/gacorica88/LEWNIS-v1-Wearable-Sweat-Lactate-Potentiostat">LEWNIS v1: Wearable Sweat-Lactate Potentiostat</a></h3>
+      A battery-powered potentiostat for needle-free lactate monitoring in sweat. It was my part of our 2026 senior design project: I designed the circuit, ran the simulations and laid out the PCB. It uses an ESP32-C3, a three-electrode analog front end and a 16-bit ADC, and measures ±17.9 µA in 0.69 nA steps. All four LTspice tests matched the hand calculations before the boards were ordered.
+      <br><br>
+      <code>Analog front end</code> <code>ESP32-C3</code> <code>LTspice</code> <code>EasyEDA Pro</code> <code>Biosensors</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="320" valign="top">
       <a href="https://github.com/gacorica88/ESP32-Turret-Face-Tracking-Live-WiFi-Stream"><img src="https://github.com/gacorica88/ESP32-Turret-Face-Tracking-Live-WiFi-Stream/raw/main/images/turret-powered-on.webp" width="300" alt="ESP32 face-tracking turret powered on"></a>
     </td>
     <td valign="top">
@@ -49,17 +60,6 @@ I'm a hands-on engineer who's just as comfortable on the people side. I like tak
       A 3D-printed pan-tilt camera that streams live video over Wi-Fi and turns to keep a face centered. An ESP32-CAM runs face detection and sends the offset over ESP-NOW to a second ESP32, which drives two servos with proportional control. I designed the mount in Fusion 360. My <a href="https://www.instructables.com/ESP32-Turret-Face-Tracking-Live-Wi-Fi-Stream/">build guide on Instructables</a> is Featured, with 13,600+ views.
       <br><br>
       <code>ESP32-CAM</code> <code>ESP-NOW</code> <code>Computer vision</code> <code>Servo control</code> <code>Fusion 360</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" valign="top">
-      <a href="https://github.com/gacorica88/LEWNIS-v1-Wearable-Sweat-Lactate-Potentiostat"><img src="https://github.com/gacorica88/LEWNIS-v1-Wearable-Sweat-Lactate-Potentiostat/raw/main/images/board-3d.png" width="300" alt="3D render of the LEWNIS v1 board"></a>
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/gacorica88/LEWNIS-v1-Wearable-Sweat-Lactate-Potentiostat">LEWNIS v1: Wearable Sweat-Lactate Potentiostat</a></h3>
-      A battery-powered potentiostat for needle-free lactate monitoring in sweat. It uses an ESP32-C3, a three-electrode analog front end and a 16-bit ADC, and measures ±17.9 µA in 0.69 nA steps. All four LTspice tests matched the hand calculations before the boards were ordered. Senior design team project, 2026.
-      <br><br>
-      <code>Analog front end</code> <code>ESP32-C3</code> <code>LTspice</code> <code>EasyEDA Pro</code> <code>Biosensors</code>
     </td>
   </tr>
   <tr>

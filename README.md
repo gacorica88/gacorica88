@@ -19,11 +19,11 @@
 
 ---
 
-I'm a hands-on engineer who's just as comfortable on the people side. I like taking an idea from a breadboard to a finished board: my wearable AI device went through four hardware revisions, and I built every part of it myself. Last summer I was a Quality Manager intern at Amazon.
+I'm a hands-on engineer who's just as comfortable on the people side. I like taking an idea from a breadboard to a finished board: my wearable AI device went through four hardware revisions, and I built every part of it myself. Last summer I was a Quality Manager intern at Amazon. I'm also getting into the world of homlabing where I'm building a home server for all my projects, housing my own models/agents, and deploying larger-scale systems.
 
 - **Studying:** Biomedical Engineering at Stevens Institute of Technology, graduating May 2027
-- **Currently:** bringing up LEWNIS v1, the sweat-lactate potentiostat I designed for my senior design project. The first boards arrive December 4.
-- **Open to:** hands-on engineering roles across hardware, embedded systems, medical devices and quality, starting after graduation
+- **Currently:** bringing up LEWNIS v1, the sweat-lactate potentiostat I designed for my senior design project. The first boards arrive December 4. Continuing my portable VPN project.
+- **Open to:** hands-on engineering roles across hardware, embedded systems, medical devices, and quality, starting after graduation
 - **Reach me:** [LinkedIn](https://www.linkedin.com/in/giorgiocorica/)
 
 ## Featured projects

@@ -3,7 +3,7 @@
   HTML comments like this one don't show on your profile.
 -->
 
-<h1 align="center">Hi, I'm Giorgio</h1>
+<h1 align="center">Hi, I'm Giorgio Corica</h1>
 
 <p align="center">
   <b>Biomedical Engineering · Stevens Institute of Technology · Class of 2027</b><br>

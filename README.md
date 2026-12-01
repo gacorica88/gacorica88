@@ -1,4 +1,8 @@
-## Hi there 👋
+Giorgio C.
+Stevens Institute of Technology
+Linkedin: https://www.linkedin.com/in/giorgiocorica/
+
+BME @ Stevens '27. Hands-on engineer: custom PCBs, embedded firmware, and edge-AI wearables.
 
 <!--
 **gacorica88/gacorica88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
